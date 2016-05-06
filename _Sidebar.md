@@ -1,18 +1,18 @@
-Block Elements  
-├ Paragraphs & Breaks  
+[Block Elements](#block_elements)  
+├ [Paragraphs & Breaks](#paragraphs-breaks)  
 ├ [Headers](#headers)  
-├ [Blockquotes](#Blockquotes)  
-├ Lists  
-├ Code Blocks  
-└ Horizontal Rules  
+├ [Blockquotes](#blockquotes)  
+├ [Lists](#lists)  
+├ [Code Blocks](#codeblocks)  
+└ [Horizontal Rules](#horizontalroles)  
 
-Span Elements  
-┣ Link  
-┣ Emphasis  
-┣ Code  
-┗ Images  
+[Span Elements](#span_elements)  
+┣ [Link](#link)  
+┣ [Emphasis](#emphasis)  
+┣ [Code](#code)  
+┗ [Images](#images)  
 
-Miscellaneous  
-┣  Automatic Links  
-┗  Escaping  
+[Miscellaneous](#miscellaneous)  
+┣  [Automatic Links](automaticlinks)  
+┗  [Escaping](escaping)  
 

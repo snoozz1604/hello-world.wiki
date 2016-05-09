@@ -12,7 +12,7 @@
 ┣ [Code](Span-Elements#code)  
 ┗ [Images](Span-Elements#images)  
 
-[Miscellaneous](#miscellaneous)  
-┣  [Automatic Links](#automaticlinks)  
-┗  [Escaping](#escaping)  
+[Miscellaneous](Miscellaneous#miscellaneous)  
+┣  [Automatic Links](Miscellaneous#automaticlinks)  
+┗  [Escaping](Miscellaneous#escaping)  
 

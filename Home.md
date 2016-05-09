@@ -1,5 +1,7 @@
 Welcome to the hello-world wiki!
 
+## table of contents
+
 ### [Block Elements](Block-Elements#block-elements)  
 ##### [Paragraphs & Breaks](Block-Elements#paragraphs--breaks)  
 ##### [Headers](Block-Elements#headers)  
